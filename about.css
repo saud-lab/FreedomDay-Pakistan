@@ -1,0 +1,59 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(./assest/images/flag.webp);
+    background-size: cover;
+}
+@font-face {
+    font-family: state;
+    src: url(./assest/fonts/OleoScript-Bold.ttf);
+}
+@media (min-width:900px) {
+    .card{
+        width: 32%;
+    }
+}
+@media (min-width:600px) and (max-width:880px) {
+    .card{
+        width: 48%;
+    }
+}
+@media (min-width:280px) and (max-width:598px) {
+    .card{
+        width: 100%;
+    }
+}
+.card{
+    border: 0px solid black;
+    height: 550px;
+    width: 310px;
+    margin-left: 2rem;
+    margin-top: 1rem;
+    box-shadow: 25px 25px 35px black;
+    border-radius: 10px;
+    padding: 1px;
+    display: inline-block;
+    margin: 3rem;
+}
+
+img{
+    width: 250px;
+    height: 250px;
+    padding: 2rem;
+    display: inline-block;
+    border-radius: 10px;  
+}
+
+h3{
+    margin-left: 3.70rem;
+    margin-top:-2rem ;
+    text-decoration: underline;
+    font-family: state;
+}
+
+b{
+    padding: 10px;
+}
+
